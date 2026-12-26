@@ -16,25 +16,21 @@ const Jason = () => {
       })
       .to('.first-vd', { opacity: 0, duration: 1, ease: 'power1.inOut' });
 
-    gsap.to(
-      '.jason .img-box',
-      {
-        scrollTrigger: {
-          trigger: '.jason',
-          start: 'top center',
-          end: '80% center',
-          scrub: 2,
-        },
-        y: -300,
-        duration: 1,
-        ease: 'power1.inOut',
+    gsap.to('.jason .img-box', {
+      scrollTrigger: {
+        trigger: '.jason',
+        start: 'top center',
+        end: '80% center',
+        scrub: 2,
       },
-      '<'
-    );
+      y: -300,
+      duration: 1,
+      ease: 'power1.inOut',
+    });
   });
 
   return (
-    <section className="jason">
+    <section id="jason" className="jason">
       <div className="max-w-lg jason-content">
         <h1>Jason Duval</h1>
         <h2>Jason wants an easy life, but things just keep getting harder.</h2>
@@ -46,16 +42,16 @@ const Jason = () => {
         </p>
 
         <div className="jason-2">
-          <img src="/images/jason-2.webp" />
+          <img src="/images/jason-2.webp" alt="Jason Duval in the Keys" />
         </div>
       </div>
 
       <div className="space-y-5 mt-96 img-box">
         <div className="jason-1">
-          <img src="/images/jason-1.webp" />
+          <img src="/images/jason-1.webp" alt="Jason Duval portrait" />
         </div>
         <div className="jason-3">
-          <img src="/images/jason-3.webp" />
+          <img src="/images/jason-3.webp" alt="Jason Duval relaxing" />
         </div>
       </div>
     </section>
