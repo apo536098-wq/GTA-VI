@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/images/fav.png" />
+    <link rel="icon" type="image/png" href="%BASE_URL%images/fav.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1c1829" />
     <meta
@@ -10,6 +10,25 @@
       content="Grand Theft Auto VI scroll-animated fan website featuring Jason Duval, Lucia Caminos, and the Leonida Keys."
     />
     <title>Grand Theft Auto VI</title>
+    <style>
+      @font-face {
+        font-family: 'Long';
+        src: url('%BASE_URL%fonts/long.woff');
+      }
+      @font-face {
+        font-family: 'Round';
+        src: url('%BASE_URL%fonts/round.woff');
+      }
+      @font-face {
+        font-family: 'Round Bold';
+        font-weight: bold;
+        src: url('%BASE_URL%fonts/round-bold.woff');
+      }
+      .mask-wrapper {
+        mask-image: url('%BASE_URL%images/big-hero-text.svg');
+        mask-repeat: no-repeat;
+      }
+    </style>
   </head>
   <body>
     <div id="root"></div>

@@ -3,6 +3,7 @@ import { useGSAP } from '@gsap/react';
 
 import ComingSoon from './ComingSoon';
 import { useMaskSettings } from '../../constants';
+import { asset } from '../utils/asset';
 
 const Hero = ({ onPlayTrailer }) => {
   const { initialMaskPos, initialMaskSize, maskPos, maskSize } =
@@ -88,12 +89,12 @@ const Hero = ({ onPlayTrailer }) => {
     <section id="hero" className="hero-section">
       <div className="size-full mask-wrapper">
         <img
-          src="/images/hero-bg.webp"
+          src={asset('/images/hero-bg.webp')}
           alt="Jason and Lucia in Vice City"
           className="scale-out"
         />
         <img
-          src="/images/hero-text.webp"
+          src={asset('/images/hero-text.webp')}
           alt="Grand Theft Auto title"
           className="title-logo fade-out"
         />
@@ -104,7 +105,7 @@ const Hero = ({ onPlayTrailer }) => {
           className="trailer-logo fade-out"
         >
           <img
-            src="/images/watch-trailer.png"
+            src={asset('/images/watch-trailer.png')}
             alt="Watch Trailer 2"
             className="w-full h-auto pointer-events-none"
           />
@@ -117,7 +118,7 @@ const Hero = ({ onPlayTrailer }) => {
           className="play-img fade-out"
         >
           <img
-            src="/images/play.png"
+            src={asset('/images/play.png')}
             alt=""
             className="w-6 md:w-7 ml-1 pointer-events-none"
           />
@@ -126,7 +127,7 @@ const Hero = ({ onPlayTrailer }) => {
 
       <div className="pointer-events-none">
         <img
-          src="/images/big-hero-text.svg"
+          src={asset('/images/big-hero-text.svg')}
           alt=""
           className="size-full object-cover mask-logo"
         />
@@ -134,7 +135,7 @@ const Hero = ({ onPlayTrailer }) => {
 
       <div className="fake-logo-wrapper">
         <img
-          src="/images/big-hero-text.svg"
+          src={asset('/images/big-hero-text.svg')}
           alt=""
           className="overlay-logo"
         />

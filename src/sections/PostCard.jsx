@@ -2,6 +2,7 @@ import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 import { attachVideoScrub } from '../utils/scrollVideo';
+import { asset } from '../utils/asset';
 
 const PostCard = ({ onExplore }) => {
   const videoRef = useRef(null);
@@ -25,7 +26,7 @@ const PostCard = ({ onExplore }) => {
 
       <div className="post-card-wrapper group hover:rotate-1 hover:scale-[1.02] transition duration-700">
         <img
-          src="/images/overlay.webp"
+          src={asset('/images/overlay.webp')}
           alt="Visit Leonida Keys postcard frame"
         />
 
@@ -34,7 +35,7 @@ const PostCard = ({ onExplore }) => {
           muted
           playsInline
           preload="auto"
-          src="/videos/postcard-vd.mp4"
+          src={asset('/videos/postcard-vd.mp4')}
         />
 
         <button

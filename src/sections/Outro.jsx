@@ -1,5 +1,6 @@
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
+import { asset } from '../utils/asset';
 
 const Outro = ({ onPlayTrailer }) => {
   useGSAP(() => {
@@ -35,7 +36,7 @@ const Outro = ({ onPlayTrailer }) => {
     <section id="outro" className="final-message">
       <div className="h-full col-center gap-8 md:gap-10 px-6">
         <img
-          src="/images/logo.webp"
+          src={asset('/images/logo.webp')}
           alt="Grand Theft Auto VI logo"
           className="md:w-72 w-52"
         />
@@ -48,12 +49,12 @@ const Outro = ({ onPlayTrailer }) => {
 
         <div className="flex-center gap-10">
           <img
-            src="/images/ps-logo.svg"
+            src={asset('/images/ps-logo.svg')}
             alt="PlayStation 5"
             className="md:w-32 w-20"
           />
           <img
-            src="/images/x-logo.svg"
+            src={asset('/images/x-logo.svg')}
             alt="Xbox Series X|S"
             className="md:w-52 w-40"
           />

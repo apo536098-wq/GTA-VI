@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { asset } from '../utils/asset';
 
 const NAV_ITEMS = [
   { label: 'Vice City', id: 'hero' },
@@ -51,7 +52,7 @@ const Navbar = ({ onPlayTrailer }) => {
           className="transition-transform duration-300 hover:scale-105"
         >
           <img
-            src="/images/nav-logo.svg"
+            src={asset('/images/nav-logo.svg')}
             alt="GTA VI"
             className="scale-90 drop-shadow-md"
           />
@@ -69,7 +70,7 @@ const Navbar = ({ onPlayTrailer }) => {
               &times;
             </span>
           ) : (
-            <img src="/images/menu.svg" alt="" className="w-9 md:w-10" />
+            <img src={asset('/images/menu.svg')} alt="" className="w-9 md:w-10" />
           )}
         </button>
       </nav>
@@ -112,12 +113,12 @@ const Navbar = ({ onPlayTrailer }) => {
 
               <div className="flex items-center gap-6 opacity-80">
                 <img
-                  src="/images/ps-logo.svg"
+                  src={asset('/images/ps-logo.svg')}
                   alt="PlayStation 5"
                   className="w-20 md:w-24"
                 />
                 <img
-                  src="/images/x-logo.svg"
+                  src={asset('/images/x-logo.svg')}
                   alt="Xbox Series X|S"
                   className="w-32 md:w-36"
                 />
