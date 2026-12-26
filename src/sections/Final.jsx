@@ -1,6 +1,7 @@
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef } from 'react';
+import { attachVideoScrub } from '../utils/scrollVideo';
 
 const Final = () => {
   const videoRef = useRef(null);
@@ -34,18 +35,8 @@ const Final = () => {
       ease: 'power1.inOut',
     });
 
-    videoRef.current.onloadedmetadata = () => {
-      tl.to(
-        videoRef.current,
-        {
-          currentTime: videoRef.current.duration,
-          duration: 3,
-          ease: 'power1.inOut',
-        },
-        '<'
-      );
-    };
-  });
+    return attachVideoScrub(videoRef.current, tl, '<', 3);
+  }, []);
 
   return (
     <section className="final">

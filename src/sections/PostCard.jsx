@@ -1,8 +1,9 @@
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
+import { attachVideoScrub } from '../utils/scrollVideo';
 
-const PostCard = () => {
+const PostCard = ({ onExplore }) => {
   const videoRef = useRef(null);
 
   useGSAP(() => {
@@ -15,36 +16,32 @@ const PostCard = () => {
       },
     });
 
-    videoRef.current.onloadedmetadata = () => {
-      tl.to(
-        videoRef.current,
-        {
-          currentTime: videoRef.current.duration,
-          duration: 3,
-          ease: 'power1.inOut',
-        },
-        '<'
-      );
-    };
-  });
+    return attachVideoScrub(videoRef.current, tl, '<', 3);
+  }, []);
 
   return (
-    <section className="post-card">
+    <section id="leonida-keys" className="post-card">
       <div className="animated-gradient-bg" />
 
-      <div className="post-card-wrapper group hover:rotate-1 hover:-[1.02] transition duration-700">
-        <img src="/images/overlay.webp" />
+      <div className="post-card-wrapper group hover:rotate-1 hover:scale-[1.02] transition duration-700">
+        <img
+          src="/images/overlay.webp"
+          alt="Visit Leonida Keys postcard frame"
+        />
 
         <video
           ref={videoRef}
           muted
           playsInline
-          autoPlay
           preload="auto"
           src="/videos/postcard-vd.mp4"
         />
 
-        <button className="group-hover:bg-yellow transation duration-700">
+        <button
+          type="button"
+          onClick={onExplore}
+          className="group-hover:bg-yellow transition duration-700 hover:scale-105"
+        >
           Explore Leonida Keys
         </button>
       </div>
