@@ -2,6 +2,7 @@ import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
 import { attachVideoScrub } from '../utils/scrollVideo';
+import { asset } from '../utils/asset';
 
 const SecondVideo = () => {
   const videoRef = useRef(null);
@@ -32,7 +33,7 @@ const SecondVideo = () => {
           muted
           playsInline
           preload="auto"
-          src="/videos/output2.mp4"
+          src={asset('/videos/output2.mp4')}
           className="size-full object-cover second-vd"
           style={{
             objectPosition: '15% 0%',

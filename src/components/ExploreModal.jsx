@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { asset } from '../utils/asset';
 
 const HIGHLIGHTS = [
   {
@@ -8,7 +9,7 @@ const HIGHLIGHTS = [
     heading: 'Sun, Saltwater & Shadows',
     description:
       'A tropical archipelago where turquoise channels, laid-back island bars, and fast boats hide some of the most dangerous waters in all of Leonida.',
-    image: '/images/hero-bg.webp',
+    image: asset('/images/hero-bg.webp'),
     tag: 'Island Chain',
     cta: 'Watch Keys Reel',
     clipIndex: 2,
@@ -19,7 +20,7 @@ const HIGHLIGHTS = [
     heading: 'Neon Nights & Endless Hustle',
     description:
       'From pastel oceanfront boulevards to rooftop skylines, Vice City glows brighter than ever — and every corner holds a bigger score or a steeper price.',
-    image: '/images/photo1.webp',
+    image: asset('/images/photo1.webp'),
     tag: 'Metropolis',
     cta: 'Watch Opening Reel',
     clipIndex: 0,
@@ -30,7 +31,7 @@ const HIGHLIGHTS = [
     heading: 'Trying To Keep It Simple',
     description:
       'Raised around grifters and crooks, Jason left the Army hoping for a quieter path in the Keys — until meeting Lucia pulled him toward something much bigger.',
-    image: '/images/jason-1.webp',
+    image: asset('/images/jason-1.webp'),
     tag: 'Protagonist',
     cta: 'Watch Character Reel',
     clipIndex: 0,
@@ -41,7 +42,7 @@ const HIGHLIGHTS = [
     heading: 'Only Smart Moves From Here',
     description:
       'Fresh out of Leonida Penitentiary, Lucia is done waiting on luck. She is ready to claim the life her family dreamed of — on her own terms.',
-    image: '/images/lucia-1.webp',
+    image: asset('/images/lucia-1.webp'),
     tag: 'Protagonist',
     cta: 'Watch Lucia Reel',
     clipIndex: 1,

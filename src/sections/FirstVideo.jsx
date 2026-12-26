@@ -2,6 +2,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { useRef } from 'react';
 import { attachVideoScrub } from '../utils/scrollVideo';
+import { asset } from '../utils/asset';
 
 const FirstVideo = () => {
   const videoRef = useRef(null);
@@ -41,7 +42,7 @@ const FirstVideo = () => {
     <section className="first-vd-wrapper">
       <div className="h-dvh">
         <video
-          src="/videos/output1.mp4"
+          src={asset('/videos/output1.mp4')}
           ref={videoRef}
           muted
           playsInline

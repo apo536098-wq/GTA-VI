@@ -1,30 +1,31 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { asset } from '../utils/asset';
 
 const TRAILER_CLIPS = [
   {
     id: 'clip-1',
     title: 'Vice City — Opening',
     subtitle: 'Part I',
-    src: '/videos/output1.mp4',
+    src: asset('/videos/output1.mp4'),
   },
   {
     id: 'clip-2',
     title: 'Lucia & Jason',
     subtitle: 'Part II',
-    src: '/videos/output2.mp4',
+    src: asset('/videos/output2.mp4'),
   },
   {
     id: 'clip-3',
     title: 'Leonida Keys',
     subtitle: 'Postcard',
-    src: '/videos/postcard-vd.mp4',
+    src: asset('/videos/postcard-vd.mp4'),
   },
   {
     id: 'clip-4',
     title: 'Final Look',
     subtitle: 'Part III',
-    src: '/videos/output3.mp4',
+    src: asset('/videos/output3.mp4'),
   },
 ];
 
@@ -87,7 +88,7 @@ const TrailerModal = ({ isOpen, onClose, initialClipIndex = 0 }) => {
         <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
           <div className="flex items-center gap-3 min-w-0">
             <img
-              src="/images/nav-logo.svg"
+              src={asset('/images/nav-logo.svg')}
               alt="VI"
               className="h-5 w-auto shrink-0"
             />

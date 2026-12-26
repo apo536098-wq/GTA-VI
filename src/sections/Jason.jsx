@@ -1,5 +1,6 @@
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
+import { asset } from '../utils/asset';
 
 const Jason = () => {
   useGSAP(() => {
@@ -42,16 +43,16 @@ const Jason = () => {
         </p>
 
         <div className="jason-2">
-          <img src="/images/jason-2.webp" alt="Jason Duval in the Keys" />
+          <img src={asset('/images/jason-2.webp')} alt="Jason Duval in the Keys" />
         </div>
       </div>
 
       <div className="space-y-5 mt-96 img-box">
         <div className="jason-1">
-          <img src="/images/jason-1.webp" alt="Jason Duval portrait" />
+          <img src={asset('/images/jason-1.webp')} alt="Jason Duval portrait" />
         </div>
         <div className="jason-3">
-          <img src="/images/jason-3.webp" alt="Jason Duval relaxing" />
+          <img src={asset('/images/jason-3.webp')} alt="Jason Duval relaxing" />
         </div>
       </div>
     </section>

@@ -1,5 +1,6 @@
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
+import { asset } from '../utils/asset';
 
 const Lucia = () => {
   useGSAP(() => {
@@ -33,10 +34,10 @@ const Lucia = () => {
     <section id="lucia" className="lucia-life">
       <div className="flex flex-col gap-5 items-end img-box lg:w-1/2 ps-10 mt-96">
         <div className="lucia-1">
-          <img src="/images/lucia-1.webp" alt="Lucia Caminos portrait" />
+          <img src={asset('/images/lucia-1.webp')} alt="Lucia Caminos portrait" />
         </div>
         <div className="lucia-3">
-          <img src="/images/lucia-3.webp" alt="Lucia Caminos outdoors" />
+          <img src={asset('/images/lucia-3.webp')} alt="Lucia Caminos outdoors" />
         </div>
       </div>
 
@@ -52,7 +53,7 @@ const Lucia = () => {
         </div>
 
         <div className="lucia-2">
-          <img src="/images/lucia-2.webp" alt="Lucia Caminos in Vice City" />
+          <img src={asset('/images/lucia-2.webp')} alt="Lucia Caminos in Vice City" />
         </div>
 
         <p className="max-w-xl lg:ps-32 ps-10">

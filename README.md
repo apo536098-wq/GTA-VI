@@ -1,10 +1,10 @@
 # 🚗 Grand Theft Auto VI (GTA 6) Fan Website
 
-A visually immersive and scroll-animated GTA 6 fan website built using **React.js** and **GSAP**. This project replicates the cinematic feel of Rockstar’s media using official visuals, motion effects, and a fully responsive layout. Hosted seamlessly on **Vercel**.
+A visually immersive and scroll-animated GTA 6 fan website built using **React.js** and **GSAP**. This project replicates the cinematic feel of Rockstar’s media using official visuals, motion effects, and a fully responsive layout. Deployed automatically via **GitHub Pages**.
 
 ## 🌐 Live Demo
 
-🔗 [https://gta-vi-peach.vercel.app/](https://gta-vi-peach.vercel.app/)
+🔗 [https://apo536098-wq.github.io/GTA-VI/](https://apo536098-wq.github.io/GTA-VI/)
 
 ---
 
